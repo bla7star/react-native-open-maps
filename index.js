@@ -12,6 +12,8 @@ export const geoCordStringify = (latitude, longitude) => {
 	return `${latitude},${longitude}`;
 }
 
+
+
 // Creates a validator for an array
 export const validateEnum = (enums = []) => (type) => {
 	if (enums.indexOf(type) === -1) {
